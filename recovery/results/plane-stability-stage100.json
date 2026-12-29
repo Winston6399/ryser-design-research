@@ -1,0 +1,352 @@
+{
+  "local_offsets": {
+    "000": -3,
+    "001": -2,
+    "010": -2,
+    "011": -2,
+    "100": -2,
+    "101": -2,
+    "110": -2,
+    "111": -3
+  },
+  "cases": [
+    {
+      "case": "plane",
+      "q": 17,
+      "quadrangles": 0,
+      "distance": 0,
+      "covers": [
+        0,
+        0
+      ],
+      "max_positive_deviation": 0,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "one switch",
+      "q": 17,
+      "quadrangles": 32,
+      "distance": 2,
+      "covers": [
+        2,
+        2
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "three 000",
+      "q": 17,
+      "quadrangles": 48,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "three 001",
+      "q": 17,
+      "quadrangles": 49,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "three 010",
+      "q": 17,
+      "quadrangles": 49,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "three 011",
+      "q": 17,
+      "quadrangles": 49,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "three 100",
+      "q": 17,
+      "quadrangles": 49,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "three 101",
+      "q": 17,
+      "quadrangles": 49,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "three 110",
+      "q": 17,
+      "quadrangles": 49,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "three 111",
+      "q": 17,
+      "quadrangles": 48,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "row overlap three",
+      "q": 17,
+      "quadrangles": 64,
+      "distance": 4,
+      "covers": [
+        3,
+        4
+      ],
+      "max_positive_deviation": 2,
+      "all_pairs_input_only": true,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "plane",
+      "q": 223,
+      "quadrangles": 0,
+      "distance": 0,
+      "covers": [
+        0,
+        0
+      ],
+      "max_positive_deviation": 0,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "one switch",
+      "q": 223,
+      "quadrangles": 444,
+      "distance": 2,
+      "covers": [
+        2,
+        2
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "three 000",
+      "q": 223,
+      "quadrangles": 666,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "three 001",
+      "q": 223,
+      "quadrangles": 667,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "three 010",
+      "q": 223,
+      "quadrangles": 667,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "three 011",
+      "q": 223,
+      "quadrangles": 667,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "three 100",
+      "q": 223,
+      "quadrangles": 667,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "three 101",
+      "q": 223,
+      "quadrangles": 667,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "three 110",
+      "q": 223,
+      "quadrangles": 667,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "three 111",
+      "q": 223,
+      "quadrangles": 666,
+      "distance": 3,
+      "covers": [
+        3,
+        3
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": true
+    },
+    {
+      "case": "row overlap three",
+      "q": 223,
+      "quadrangles": 888,
+      "distance": 4,
+      "covers": [
+        3,
+        4
+      ],
+      "max_positive_deviation": 2,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "random switches 2",
+      "q": 223,
+      "quadrangles": 888,
+      "distance": 4,
+      "covers": [
+        4,
+        4
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "random switches 4",
+      "q": 223,
+      "quadrangles": 1776,
+      "distance": 8,
+      "covers": [
+        8,
+        8
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "random switches 8",
+      "q": 223,
+      "quadrangles": 3552,
+      "distance": 16,
+      "covers": [
+        16,
+        16
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": false
+    },
+    {
+      "case": "random switches 12",
+      "q": 223,
+      "quadrangles": 5328,
+      "distance": 24,
+      "covers": [
+        24,
+        24
+      ],
+      "max_positive_deviation": 1,
+      "all_pairs_input_only": false,
+      "within_uniform_bound": false
+    }
+  ]
+}

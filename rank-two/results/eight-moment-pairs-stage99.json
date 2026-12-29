@@ -1,0 +1,110 @@
+{
+  "4": {
+    "square_patterns": 464,
+    "spectral_pairs": 1608,
+    "survivors": [
+      [
+        2223,
+        22769
+      ],
+      [
+        22769,
+        2223
+      ],
+      [
+        6980,
+        6980
+      ],
+      [
+        6980,
+        23547
+      ],
+      [
+        23547,
+        6980
+      ],
+      [
+        23547,
+        23547
+      ],
+      [
+        8196,
+        8196
+      ],
+      [
+        25055,
+        25055
+      ],
+      [
+        25059,
+        25059
+      ]
+    ]
+  },
+  "5": {
+    "square_patterns": 225,
+    "spectral_pairs": 949,
+    "survivors": [
+      [
+        2223,
+        2223
+      ],
+      [
+        22769,
+        22769
+      ],
+      [
+        23547,
+        23547
+      ],
+      [
+        25055,
+        25055
+      ],
+      [
+        25059,
+        25059
+      ]
+    ]
+  },
+  "6": {
+    "square_patterns": 73,
+    "spectral_pairs": 167,
+    "survivors": []
+  },
+  "7": {
+    "square_patterns": 70,
+    "spectral_pairs": 184,
+    "survivors": []
+  },
+  "8": {
+    "square_patterns": 46,
+    "spectral_pairs": 118,
+    "survivors": []
+  },
+  "9": {
+    "square_patterns": 70,
+    "spectral_pairs": 252,
+    "survivors": []
+  },
+  "10": {
+    "square_patterns": 48,
+    "spectral_pairs": 122,
+    "survivors": []
+  },
+  "11": {
+    "square_patterns": 46,
+    "spectral_pairs": 116,
+    "survivors": []
+  },
+  "12": {
+    "square_patterns": 46,
+    "spectral_pairs": 122,
+    "survivors": []
+  },
+  "13": {
+    "square_patterns": 52,
+    "spectral_pairs": 194,
+    "survivors": []
+  }
+}

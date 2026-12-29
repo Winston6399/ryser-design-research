@@ -1,0 +1,30 @@
+{
+  "1": {
+    "patterns": 0,
+    "moment_survivors": []
+  },
+  "2": {
+    "patterns": 1,
+    "moment_survivors": []
+  },
+  "3": {
+    "patterns": 2,
+    "moment_survivors": []
+  },
+  "4": {
+    "patterns": 8,
+    "moment_survivors": []
+  },
+  "5": {
+    "patterns": 37,
+    "moment_survivors": []
+  },
+  "6": {
+    "patterns": 254,
+    "moment_survivors": []
+  },
+  "7": {
+    "patterns": 2160,
+    "moment_survivors": []
+  }
+}

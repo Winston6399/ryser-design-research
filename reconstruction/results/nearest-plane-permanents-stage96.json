@@ -1,0 +1,86 @@
+{
+  "3": {
+    "design": {
+      "sparse": "3852",
+      "dense": "64803969",
+      "histograms": 30
+    },
+    "endpoints": [
+      {
+        "sparse": "4232",
+        "dense": "64936500",
+        "histograms": 170,
+        "parameter": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "sparse": "4232",
+        "dense": "64936596",
+        "histograms": 202,
+        "parameter": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "4": {
+    "design": {
+      "sparse": "18534400",
+      "dense": "197180520014200832",
+      "histograms": 132
+    },
+    "endpoints": [
+      {
+        "sparse": "19448928",
+        "dense": "197239371523812480",
+        "histograms": 2102,
+        "parameter": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "sparse": "19425600",
+        "dense": "197239378771094656",
+        "histograms": 2230,
+        "parameter": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "sparse": "19441616",
+        "dense": "197239371487932352",
+        "histograms": 2142,
+        "parameter": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "sparse": "19427088",
+        "dense": "197239378603335232",
+        "histograms": 2312,
+        "parameter": [
+          1,
+          1,
+          1,
+          2
+        ]
+      }
+    ]
+  }
+}

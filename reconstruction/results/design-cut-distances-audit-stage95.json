@@ -1,0 +1,44 @@
+{
+  "checked_cells": 21,
+  "min_switches": {
+    "0": 8,
+    "2": 7,
+    "4": 5,
+    "6": 3
+  },
+  "largest_shores": {
+    "3x3": {
+      "incidences": 6,
+      "labelled_shores": 234
+    },
+    "4x4": {
+      "incidences": 9,
+      "labelled_shores": 468
+    },
+    "5x5": {
+      "incidences": 12,
+      "labelled_shores": 2925
+    },
+    "6x6": {
+      "incidences": 16,
+      "labelled_shores": 702
+    },
+    "4x3": {
+      "incidences": 7,
+      "labelled_shores": 1404
+    },
+    "5x4": {
+      "incidences": 10,
+      "labelled_shores": 4680
+    },
+    "6x5": {
+      "incidences": 14,
+      "labelled_shores": 702
+    },
+    "7x6": {
+      "incidences": 18,
+      "labelled_shores": 234
+    }
+  },
+  "AI_assisted": true
+}

@@ -1,0 +1,8 @@
+{
+  "checked_transitions": 3372,
+  "classes": 55,
+  "distinct_permanent_pairs": 51,
+  "tied_pairs_proved_nonisomorphic": 7,
+  "all_witnesses_replayed": true,
+  "AI_assisted": true
+}

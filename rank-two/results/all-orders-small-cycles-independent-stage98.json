@@ -1,0 +1,44 @@
+{
+  "1": {
+    "order_upper_bound": 4,
+    "patterns": 0,
+    "moment_tests": 0,
+    "survivors": 0
+  },
+  "2": {
+    "order_upper_bound": 10,
+    "patterns": 1,
+    "moment_tests": 0,
+    "survivors": 0
+  },
+  "3": {
+    "order_upper_bound": 21,
+    "patterns": 2,
+    "moment_tests": 0,
+    "survivors": 0
+  },
+  "4": {
+    "order_upper_bound": 36,
+    "patterns": 8,
+    "moment_tests": 0,
+    "survivors": 0
+  },
+  "5": {
+    "order_upper_bound": 54,
+    "patterns": 37,
+    "moment_tests": 2,
+    "survivors": 0
+  },
+  "6": {
+    "order_upper_bound": 76,
+    "patterns": 254,
+    "moment_tests": 4,
+    "survivors": 0
+  },
+  "7": {
+    "order_upper_bound": 103,
+    "patterns": 2160,
+    "moment_tests": 25,
+    "survivors": 0
+  }
+}

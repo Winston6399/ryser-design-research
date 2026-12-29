@@ -1,0 +1,12 @@
+{
+  "reverse_ball_layers_up_to_row_permutations": [
+    1,
+    36,
+    636,
+    5502,
+    9577
+  ],
+  "plane_in_reverse_ball_through_four": false,
+  "verified_path_length": 5,
+  "AI_assisted": true
+}

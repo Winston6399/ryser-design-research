@@ -1,0 +1,88 @@
+{
+  "burnside": {
+    "3": {
+      "side_preserving": 2,
+      "with_duality": 2
+    },
+    "4": {
+      "side_preserving": 6,
+      "with_duality": 4
+    },
+    "5": {
+      "side_preserving": 25,
+      "with_duality": 18
+    },
+    "7": {
+      "side_preserving": 140,
+      "with_duality": 89
+    },
+    "8": {
+      "side_preserving": 90,
+      "with_duality": 52
+    },
+    "9": {
+      "side_preserving": 263,
+      "with_duality": 159
+    },
+    "11": {
+      "side_preserving": 1254,
+      "with_duality": 712
+    },
+    "13": {
+      "side_preserving": 2717,
+      "with_duality": 1504
+    },
+    "16": {
+      "side_preserving": 1772,
+      "with_duality": 956
+    }
+  },
+  "direct": {
+    "3": {
+      "permanent_pairs": [
+        [
+          3852,
+          64803969
+        ],
+        [
+          4232,
+          64936500
+        ],
+        [
+          4232,
+          64936596
+        ]
+      ],
+      "side_preserving_classes": 2,
+      "number_of_decorations": 8
+    },
+    "4": {
+      "permanent_pairs": [
+        [
+          18534400,
+          197180520014200832
+        ],
+        [
+          19448928,
+          197239371523812480
+        ],
+        [
+          19425600,
+          197239378771094656
+        ],
+        [
+          19441616,
+          197239371487932352
+        ],
+        [
+          19427088,
+          197239378603335232
+        ]
+      ],
+      "side_preserving_classes": 6,
+      "number_of_decorations": 216
+    }
+  },
+  "all_parent_counts_rechecked": true,
+  "AI_assisted": true
+}

@@ -1,0 +1,17 @@
+{
+  "method": "integer margin vectors and unlabelled columns",
+  "exact_terms_by_degree": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    12,
+    18,
+    32,
+    54,
+    107,
+    204
+  ],
+  "all_equal": true
+}

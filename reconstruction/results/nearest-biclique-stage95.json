@@ -1,0 +1,85 @@
+{
+  "q3": {
+    "labelled_endpoints": 1872,
+    "one_triangle": {
+      "vertices": [
+        0,
+        1,
+        4
+      ],
+      "sides": [
+        0,
+        1,
+        4
+      ]
+    },
+    "permanent_pairs": [
+      {
+        "sparse": 4232,
+        "dense": 64936500,
+        "per_triangle": 4
+      },
+      {
+        "sparse": 4232,
+        "dense": 64936596,
+        "per_triangle": 4
+      }
+    ]
+  },
+  "q2": {
+    "root": [
+      42,
+      25,
+      76,
+      7,
+      82,
+      97,
+      52
+    ],
+    "examined_targets": 29400,
+    "count_at_most_four": 0,
+    "distance": 5,
+    "witness_rows": [
+      11,
+      11,
+      100,
+      11,
+      84,
+      112,
+      52
+    ],
+    "path": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        5,
+        2
+      ],
+      [
+        0,
+        4,
+        2,
+        1
+      ],
+      [
+        1,
+        5,
+        4,
+        0
+      ],
+      [
+        2,
+        3,
+        3,
+        2
+      ]
+    ]
+  },
+  "AI_assisted": true
+}
