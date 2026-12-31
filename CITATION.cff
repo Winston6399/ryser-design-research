@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this repository if you use the design computations, certificates or verification programs."
+title: "Computations on designs and permanents"
+authors:
+  - name: "Winston6399"
+    website: "https://github.com/Winston6399"
+date-released: "2026-12-29"
+repository-code: "https://github.com/Winston6399/ryser-design-research"
+commit: "94492f4a33ccb6c4848d6610afa2da949005e148"
+url: "https://github.com/Winston6399/ryser-design-research/tree/94492f4a33ccb6c4848d6610afa2da949005e148"
+keywords:
+  - "Ryser design conjecture"
+  - "projective planes"
+  - "matrix permanents"
